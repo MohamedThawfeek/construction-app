@@ -1,0 +1,189 @@
+{
+  "navbar": {
+    "logo": "EKP Builders",
+    "logoDescription": "Construction & Builders",
+    "navLinks": [
+      { "name": "Home", "path": "/" },
+      { "name": "Services", "path": "/services" },
+      { "name": "About", "path": "/about" },
+      { "name": "Projects", "path": "/projects" },
+      { "name": "Contact", "path": "/contact" }
+    ]
+  },
+  "hero": {
+    "title": "Building Your Dreams Into Reality",
+    "description": "Professional construction services with over 25 years of experience. We deliver quality projects on time and within budget.",
+    "hilight": [
+      "Licensed & Insured",
+      "25+ Years Experience",
+      "Quality Guaranteed"
+    ],
+    "buttonText": "Get a Free Quote",
+    "buttonText1": "View Our Work"
+  },
+  "experience": [
+    {
+      "label": "Projects Completed",
+      "value": "100+"
+    },
+    {
+      "label": "Years of Experience",
+      "value": "25+"
+    },
+    {
+      "label": "Quality Guaranteed",
+      "value": "100+"
+    },
+    {
+      "label": "Projects Completed",
+      "value": "98%"
+    }
+  ],
+  "service": {
+    "title": "Our Services",
+    "description": "Comprehensive construction solutions for residential and commercial",
+    "hilight": "Projects",
+    "services": [
+      {
+        "name": "Commercial Construction",
+        "description": "Office buildings, retail spaces, and commercial properties built to the highest standards.",
+        "icon": "building"
+      },
+      {
+        "name": "Residential Building",
+        "description": "Custom homes, renovations, and residential developments tailored to your vision.",
+        "icon": "home"
+      },
+      {
+        "name": "Renovation & Remodeling",
+        "description": "Transform your existing space with our expert renovation and remodeling services.",
+        "icon": "wrench"
+      },
+      {
+        "name": "Project Management",
+        "description": "End-to-end project management ensuring timely delivery and quality control.",
+        "icon": "hardhat"
+      },
+      {
+        "name": "Interior Design & Finishing",
+        "description": "Complete interior solutions from design to final finishing touches.",
+        "icon": "paint"
+      },
+      {
+        "name": "Repair & Maintenance",
+        "description": "Professional repair and maintenance services to keep your property in top condition.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "about": {
+    "title": "Building Excellence Since 1999",
+    "description": "BuildPro Construction is a leading construction company with over 25 years of experience in delivering high-quality residential and commercial projects. Our commitment to excellence, safety, and client satisfaction has made us a trusted name in the industry.",
+    "description2": "We pride ourselves on our attention to detail, innovative construction methods, and dedication to bringing our clients' visions to life. From initial planning to final completion, we're with you every step of the way.",
+    "items": [
+      {
+        "icon": "certificate",
+        "title": "Quality First",
+        "description": "We never compromise on quality and deliver excellence in every project."
+      },
+      {
+        "icon": "people",
+        "title": "Expert Team",
+        "description": "Highly skilled professionals with decades of combined experience."
+      },
+      {
+        "icon": "time",
+        "title": "On-Time Delivery",
+        "description": "We respect deadlines and ensure projects are completed on schedule."
+      },
+      {
+        "icon": "shield",
+        "title": "Safety Standards",
+        "description": "Strict adherence to safety protocols and industry regulations."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "description": "Take a look at some of our recently completed projects",
+    "projects": [
+      {
+        "name": "Modern Family Home",
+        "location": "Beverly Hills, CA",
+        "description": "Luxury 5-bedroom custom home with modern amenities",
+        "type": "Residential"
+      },
+      {
+        "name": "Downtown Office Complex",
+        "location": "Los Angeles, CA",
+        "description": "12-story modern office building with sustainable design",
+        "type": "Commercial"
+      },
+      {
+        "name": "Riverside Apartments",
+        "location": "San Diego, CA",
+        "description": "80-unit luxury apartment complex with waterfront views",
+        "type": "Residential"
+      },
+      {
+        "name": "Shopping Center Renovation",
+        "location": "San Francisco, CA",
+        "description": "Complete renovation and expansion of retail space",
+        "type": "Commercial"
+      },
+      {
+        "name": "Hillside Villa",
+        "location": "Malibu, CA",
+        "description": "Stunning hillside villa with panoramic ocean views",
+        "type": "Residential"
+      },
+      {
+        "name": "Tech Campus",
+        "location": "Silicon Valley, CA",
+        "description": "State-of-the-art technology campus with innovative design",
+        "type": "Commercial"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "Ready to start your project? Contact us today for a free consultation",
+    "phone": {
+      "icon": "phone",
+      "title": "Phone",
+      "numbers": ["+1 (555) 123-4567", "+1 (555) 987-6543"]
+    },
+    "email": {
+      "title": "Email",
+      "addresses": ["info@buildpro.com", "projects@buildpro.com"]
+    },
+    "office": {
+      "title": "Office",
+      "address": ["123 Construction Avenue", "Los Angeles, CA 90012", "United States"]
+    },
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Service Required",
+      "projectDetails": "Project Details",
+      "sendMessage": "Send Message",
+      "selectService": "Select a service",
+      "projectPlaceholder": "Tell us about your project...",
+      "services": [
+        "Commercial Construction",
+        "Residential Building",
+        "Renovation & Remodeling",
+        "Project Management",
+        "Interior Design & Finishing",
+        "Repair & Maintenance"
+      ]
+    }
+  },
+  "footer":{
+    "title": "EKP Builders",
+    "subtitle": "Construction & Builders",
+    "description": "Professional construction services with over 25 years of experience building quality projects.",
+    "copyright": "© 2026 EKP Builders. All rights reserved."
+  }
+}
